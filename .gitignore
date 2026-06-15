@@ -1,0 +1,29 @@
+# Local, machine-specific & untracked
+.claude/local/
+.claude/settings.local.json
+
+# Dependencies
+node_modules/
+
+# Build output (/build заякорен: каталог-исходник вида site/build не задевает)
+dist/
+/build/
+out/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets & credentials — NEVER commit
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+service-account.json
